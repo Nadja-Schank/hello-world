@@ -1,2 +1,2 @@
 Hello!
-This is my first Git project.
+Das ist mein erstes Git Projekt.
